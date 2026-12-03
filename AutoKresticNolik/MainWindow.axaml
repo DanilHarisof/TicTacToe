@@ -1,0 +1,15 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AutoKresticNolik.MainWindow"
+        Title="AutoKresticNolik" Background="SkyBlue" MaxHeight="400"
+        MaxWidth="400">
+    <StackPanel>
+        <Label HorizontalAlignment="Center" FontSize="15" Margin="0 80 0 0">Введите размер поля</Label>
+        <TextBox Name="fieldSize" Width="300" Margin="0 10"></TextBox>
+        <Button Click="Button_Click" Background="DarkSeaGreen" HorizontalAlignment="Center" Margin="0 50">Начать игру</Button>
+        <Label Name="Error" Foreground="Red" HorizontalAlignment="Center" FontSize="15"></Label>
+    </StackPanel>
+</Window>
